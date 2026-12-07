@@ -37,9 +37,8 @@ dependencies: [
 ]
 ```
 
-> Replace `<version>` with a tag from this repository (listed under **Tags**
-> or **Releases**). Prerelease tags carry a `-beta.N` suffix, where `N` is
-> the prerelease number.
+> Replace `<version>` with a tag from this repository (listed under **Tags**).
+> Prerelease tags carry a `-beta.N` suffix, where `N` is the prerelease number.
 
 Then add `Yodo1MasMediationYso` to your target:
 

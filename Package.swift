@@ -13,7 +13,7 @@ let package = Package(
     dependencies: [
         .package(url: "https://github.com/AppLovin/AppLovin-MAX-Swift-Package.git", exact: "13.6.4"),
         .package(url: "https://bitbucket.org/ysocorp/ysonetwork-ios-sdk.git", exact: "1.2.1"),
-        .package(url: "https://github.com/Yodo1Games/MAS-Swift-Package-Core.git", exact: "5.0.0-beta.5"),
+        .package(url: "https://github.com/Yodo1Games/MAS-Swift-Package-Core.git", exact: "5.0.0-beta.6"),
     ],
     targets: [
         // ==================== Yodo1MasMediationYso ====================
@@ -29,7 +29,7 @@ let package = Package(
         ),
         .binaryTarget(
             name: "Yodo1MasMediationYso",
-            url: "https://mas-artifacts.yodo1.com/5.0.0-beta.5/iOS/Pre/spm/Yodo1MasMediationYso/Yodo1MasMediationYso-5.0.0-beta.5.zip",
+            url: "https://mas-artifacts.yodo1.com/5.0.0-beta.6/iOS/Pre/spm/Yodo1MasMediationYso/Yodo1MasMediationYso-5.0.0-beta.6.zip",
             checksum: "5a92e5e470aead90a0ffee5e7e1349551dae9f890d3a6a20fa0f74df0720bf6d"
         ),
         // ==================== Yodo1MasMediationYso-AppLovinMediationYSONetworkAdapter ====================
@@ -44,7 +44,7 @@ let package = Package(
         ),
         .binaryTarget(
             name: "AppLovinMediationYSONetworkAdapter",
-            url: "https://mas-artifacts.yodo1.com/5.0.0-beta.5/iOS/Pre/spm/Yodo1MasMediationYso/AppLovinMediationYSONetworkAdapter-5.0.0-beta.5.zip",
+            url: "https://mas-artifacts.yodo1.com/5.0.0-beta.6/iOS/Pre/spm/Yodo1MasMediationYso/AppLovinMediationYSONetworkAdapter-5.0.0-beta.6.zip",
             checksum: "9c66ec75fc037b8d40b5ecea4d7e95df9406ae910e4380b0d62553ed1fa8362c"
         ),
     ]
